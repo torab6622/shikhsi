@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>امیرحسین علی‌نژاد | وبسایت شخصی</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍💻</text></svg>">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+  <div class="nav-container">
+    <a class="nav-logo" onclick="navigate('home')" style="cursor:pointer">👨‍💻 امیرحسین</a>
+    <button class="nav-toggle" aria-label="منو">☰</button>
+    <ul class="nav-links">
+      <li><a onclick="navigate('home')"    data-page="home">    🏠 خانه</a></li>
+      <li><a onclick="navigate('profile')" data-page="profile"> 👤 مشخصات</a></li>
+      <li><a onclick="navigate('goals')"   data-page="goals">   🎯 اهداف</a></li>
+      <li><a onclick="navigate('skills')"  data-page="skills">  💡 تخصص</a></li>
+      <li><a onclick="navigate('gallery')" data-page="gallery"> 🖼️ گالری</a></li>
+      <li><a onclick="navigate('about')"   data-page="about">   📖 درباره من</a></li>
+      <li><a onclick="navigate('contact')" data-page="contact"> 📞 تماس</a></li>
+      <li><a onclick="navigate('login')"   data-page="login">   🔐 مدیریت</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ==========================================
+     صفحه ۱: خانه
+========================================== -->
+<div id="page-home" class="page">
+  <div class="hero">
+    <div class="hero-avatar">👨‍💻</div>
+    <div class="hero-text">
+      <h1>امیرحسین علی‌نژاد</h1>
+      <p>دانشجوی رشته شبکه و نرم‌افزار | علاقه‌مند به برنامه‌نویسی و فناوری</p>
+      <div class="hero-tags">
+        <span class="tag blue">💻 برنامه‌نویسی</span>
+        <span class="tag blue">🌐 شبکه</span>
+        <span class="tag">🎬 فیلم</span>
+        <span class="tag">📚 یادگیری</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="quick-links">
+    <div class="quick-link" onclick="navigate('profile')">
+      <div class="quick-link-icon">👤</div>
+      <div class="quick-link-text">
+        <strong>مشخصات</strong>
+        <span>اطلاعات شخصی</span>
+      </div>
+    </div>
+    <div class="quick-link" onclick="navigate('goals')">
+      <div class="quick-link-icon">🎯</div>
+      <div class="quick-link-text">
+        <strong>اهداف</strong>
+        <span>پیشرفت و برنامه‌ها</span>
+      </div>
+    </div>
+    <div class="quick-link" onclick="navigate('skills')">
+      <div class="quick-link-icon">💡</div>
+      <div class="quick-link-text">
+        <strong>تخصص‌ها</strong>
+        <span>مهارت‌ها و توانایی‌ها</span>
+      </div>
+    </div>
+    <div class="quick-link" onclick="navigate('gallery')">
+      <div class="quick-link-icon">🖼️</div>
+      <div class="quick-link-text">
+        <strong>گالری</strong>
+        <span>تصاویر و عکس‌ها</span>
+      </div>
+    </div>
+    <div class="quick-link" onclick="navigate('about')">
+      <div class="quick-link-icon">📖</div>
+      <div class="quick-link-text">
+        <strong>درباره من</strong>
+        <span>سفر تحصیلی</span>
+      </div>
+    </div>
+    <div class="quick-link" onclick="navigate('contact')">
+      <div class="quick-link-icon">📞</div>
+      <div class="quick-link-text">
+        <strong>تماس</strong>
+        <span>ارسال پیام</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==========================================
+     صفحه ۲: مشخصات
+========================================== -->
+<div id="page-profile" class="page">
+  <div class="page-header">
+    <h1>👤 مشخصات شخصی</h1>
+    <p>اطلاعات و مشخصات فردی</p>
+  </div>
+
+  <div class="profile-grid">
+    <div class="card">
+      <div class="card-title">🪪 اطلاعات هویتی</div>
+      <ul class="info-list">
+        <li class="info-item">
+          <span class="info-label">👤 نام و نام خانوادگی</span>
+          <span class="info-value">امیرحسین علی‌نژاد</span>
+        </li>
+        <li class="info-item">
+          <span class="info-label">🆔 کد ملی</span>
+          <span class="info-value" style="direction:ltr;font-family:monospace">3040900382</span>
+        </li>
+        <li class="info-item">
+          <span class="info-label">🎓 رشته تحصیلی</span>
+          <span class="info-value">شبکه و نرم‌افزار</span>
+        </li>
+        <li class="info-item">
+          <span class="info-label">🏫 مقطع</span>
+          <span class="info-value">هنرستان</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="card-title">❤️ علاقه‌مندی‌ها</div>
+      <div class="interest-grid">
+        <div class="interest-chip">🎬 فیلم</div>
+        <div class="interest-chip">💻 برنامه‌نویسی</div>
+        <div class="interest-chip">🌐 شبکه و اینترنت</div>
+        <div class="interest-chip">🎮 بازی</div>
+        <div class="interest-chip">📚 مطالعه</div>
+        <div class="interest-chip">🎵 موسیقی</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">📊 اطلاعات تکمیلی</div>
+      <ul class="info-list">
+        <li class="info-item">
+          <span class="info-label">🌍 زبان‌ها</span>
+          <span class="info-value">فارسی، انگلیسی (مقدماتی)</span>
+        </li>
+        <li class="info-item">
+          <span class="info-label">🏙️ شهر</span>
+          <span class="info-value">ایران</span>
+        </li>
+        <li class="info-item">
+          <span class="info-label">📅 وضعیت</span>
+          <span class="info-value">دانش‌آموز</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="card-title">💬 درباره خودم</div>
+      <p style="color:var(--text-muted);font-size:.9rem;line-height:1.8">
+        سلام! من امیرحسین هستم. علاقه زیادی به دنیای فناوری و برنامه‌نویسی دارم.
+        در حال یادگیری HTML، CSS، PHP و کار با دیتابیس هستم و امیدوارم
+        در آینده یک توسعه‌دهنده حرفه‌ای بشم.
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- ==========================================
+     صفحه ۳: اهداف
+========================================== -->
+<div id="page-goals" class="page">
+  <div class="page-header">
+    <h1>🎯 اهداف و برنامه‌ها</h1>
+    <p>اهداف زندگی و درصد پیشرفت در هر یک</p>
+  </div>
+
+  <div class="card">
+    <div class="card-title">🚀 اهداف اصلی</div>
+
+    <div class="goal-item">
+      <div class="goal-header">
+        <div class="goal-title">🌐 یادگیری طراحی وب (HTML & CSS)</div>
+        <div class="goal-percent">75%</div>
+      </div>
+      <p class="goal-desc">تسلط کامل بر HTML5 و CSS3 و ساخت سایت‌های زیبا و ریسپانسیو</p>
+      <div class="progress-bar"><div class="progress-fill" data-percent="75"></div></div>
+    </div>
+
+    <div class="goal-item">
+      <div class="goal-header">
+        <div class="goal-title">⚙️ یادگیری PHP و Back-end</div>
+        <div class="goal-percent">50%</div>
+      </div>
+      <p class="goal-desc">برنامه‌نویسی سمت سرور با PHP و کار با دیتابیس MySQL</p>
+      <div class="progress-bar"><div class="progress-fill" data-percent="50"></div></div>
+    </div>
+
+    <div class="goal-item">
+      <div class="goal-header">
+        <div class="goal-title">🗄️ تسلط بر دیتابیس MySQL</div>
+        <div class="goal-percent">45%</div>
+      </div>
+      <p class="goal-desc">طراحی دیتابیس، نوشتن کوئری‌های پیچیده و بهینه‌سازی</p>
+      <div class="progress-bar"><div class="progress-fill" data-percent="45"></div></div>
+    </div>
+
+    <div class="goal-item">
+      <div class="goal-header">
+        <div class="goal-title">🌍 یادگیری زبان انگلیسی</div>
+        <div class="goal-percent green-text">30%</div>
+      </div>
+      <p class="goal-desc">رسیدن به سطح B2 برای مطالعه منابع خارجی</p>
+      <div class="progress-bar"><div class="progress-fill green" data-percent="30"></div></div>
+    </div>
+
+    <div class="goal-item">
+      <div class="goal-header">
+        <div class="goal-title">🖥️ تسلط بر شبکه‌های کامپیوتری</div>
+        <div class="goal-percent">60%</div>
+      </div>
+      <p class="goal-desc">درک عمیق از TCP/IP، روتینگ، سوئیچینگ و امنیت شبکه</p>
+      <div class="progress-bar"><div class="progress-fill" data-percent="60"></div></div>
+    </div>
+
+    <div class="goal-item">
+      <div class="goal-header">
+        <div class="goal-title">🎓 قبولی در دانشگاه رشته IT</div>
+        <div class="goal-percent orange-text">20%</div>
+      </div>
+      <p class="goal-desc">ادامه تحصیل در دانشگاه معتبر در رشته مرتبط با فناوری اطلاعات</p>
+      <div class="progress-bar"><div class="progress-fill orange" data-percent="20"></div></div>
+    </div>
+
+    <div class="goal-item">
+      <div class="goal-header">
+        <div class="goal-title">💼 ساخت اولین پروژه واقعی</div>
+        <div class="goal-percent">80%</div>
+      </div>
+      <p class="goal-desc">ساخت این وبسایت شخصی به عنوان اولین پروژه حرفه‌ای!</p>
+      <div class="progress-bar"><div class="progress-fill" data-percent="80"></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ==========================================
+     صفحه ۴: تخصص
+========================================== -->
+<div id="page-skills" class="page">
+  <div class="page-header">
+    <h1>💡 تخصص‌ها و مهارت‌ها</h1>
+    <p>آنچه بلدم و در حال یادگیری آن هستم</p>
+  </div>
+
+  <div class="skills-grid">
+    <div class="skill-card">
+      <div class="skill-icon">💻</div>
+      <div class="skill-name">تسلط به کامپیوتر</div>
+      <div class="skill-level">⭐⭐⭐⭐⭐ حرفه‌ای</div>
+      <p class="skill-desc">آشنایی کامل با سیستم‌عامل ویندوز، نصب و راه‌اندازی نرم‌افزارها، رفع مشکلات سیستم</p>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-icon">🌐</div>
+      <div class="skill-name">HTML & CSS</div>
+      <div class="skill-level">⭐⭐⭐⭐ خوب</div>
+      <p class="skill-desc">طراحی صفحات وب ریسپانسیو، کار با CSS مدرن، Flexbox، Grid</p>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-icon">⚙️</div>
+      <div class="skill-name">PHP</div>
+      <div class="skill-level">⭐⭐⭐ متوسط</div>
+      <p class="skill-desc">برنامه‌نویسی سمت سرور، کار با فرم‌ها، session، ارتباط با دیتابیس</p>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-icon">🗄️</div>
+      <div class="skill-name">MySQL</div>
+      <div class="skill-level">⭐⭐⭐ متوسط</div>
+      <p class="skill-desc">طراحی جداول، نوشتن کوئری SELECT/INSERT/UPDATE/DELETE، کار با PDO</p>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-icon">🔌</div>
+      <div class="skill-name">شبکه‌های کامپیوتری</div>
+      <div class="skill-level">⭐⭐⭐⭐ خوب</div>
+      <p class="skill-desc">آشنایی با TCP/IP، DNS، DHCP، راه‌اندازی شبکه LAN، مفاهیم امنیت شبکه</p>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-icon">🐧</div>
+      <div class="skill-name">لینوکس (مقدماتی)</div>
+      <div class="skill-level">⭐⭐ مقدماتی</div>
+      <p class="skill-desc">کار با ترمینال، دستورات پایه Linux، نصب و مدیریت سرویس‌ها</p>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-icon">📝</div>
+      <div class="skill-name">حل مسئله</div>
+      <div class="skill-level">⭐⭐⭐⭐ خوب</div>
+      <p class="skill-desc">توانایی debug کردن کدها، جستجوی راه‌حل، یادگیری از خطاها</p>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-icon">🎨</div>
+      <div class="skill-name">طراحی UI/UX</div>
+      <div class="skill-level">⭐⭐⭐ متوسط</div>
+      <p class="skill-desc">آشنایی با اصول طراحی رابط کاربری، تجربه کاربری و زیبایی‌شناسی وب</p>
+    </div>
+  </div>
+</div>
+
+<!-- ==========================================
+     صفحه ۵: گالری
+========================================== -->
+<div id="page-gallery" class="page">
+  <div class="page-header">
+    <h1>🖼️ گالری تصاویر</h1>
+    <p>عکس‌ها و تصاویر شخصی</p>
+  </div>
+
+  <div id="gallery-alert" class="alert"></div>
+
+  <div class="gallery-toolbar">
+    <div style="font-size:.875rem;color:var(--text-muted)">تصاویر از دیتابیس بارگذاری می‌شوند</div>
+    <button class="btn btn-primary" id="upload-btn" onclick="openModal('upload-modal')" style="display:none">
+      ➕ افزودن تصویر
+    </button>
+  </div>
+
+  <div class="gallery-grid" id="gallery-grid">
+    <div style="grid-column:1/-1;text-align:center;padding:40px;color:#64748b">در حال بارگذاری...</div>
+  </div>
+</div>
+
+<!-- ==========================================
+     صفحه ۶: درباره من
+========================================== -->
+<div id="page-about" class="page">
+  <div class="page-header">
+    <h1>📖 درباره من</h1>
+    <p>سفر تحصیلی، اهداف آینده و آرزوها</p>
+  </div>
+
+  <div class="stat-row">
+    <div class="stat-box">
+      <div class="stat-number">۸+</div>
+      <div class="stat-label">سال تجربه با کامپیوتر</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-number">۵+</div>
+      <div class="stat-label">پروژه انجام شده</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-number">۳</div>
+      <div class="stat-label">زبان برنامه‌نویسی</div>
+    </div>
+  </div>
+
+  <div class="profile-grid">
+    <div class="card">
+      <div class="card-title">🛤️ مسیر تحصیلی</div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">دبستان</div>
+          <div class="timeline-title">آشنایی با کامپیوتر</div>
+          <p class="timeline-desc">اولین آشنایی با دنیای دیجیتال و علاقه به فناوری</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">راهنمایی</div>
+          <div class="timeline-title">یادگیری برنامه‌های کامپیوتری</div>
+          <p class="timeline-desc">شروع یادگیری Office، کار با اینترنت و شبکه‌های اجتماعی</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">هنرستان</div>
+          <div class="timeline-title">رشته شبکه و نرم‌افزار</div>
+          <p class="timeline-desc">ورود به دنیای برنامه‌نویسی: HTML, CSS, PHP, MySQL</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot" style="background:var(--accent)"></div>
+          <div class="timeline-year" style="color:var(--accent)">آینده</div>
+          <div class="timeline-title">دانشگاه IT</div>
+          <p class="timeline-desc">هدف: ادامه تحصیل در رشته فناوری اطلاعات در دانشگاه</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">💭 آرزوها و رویاها</div>
+      <ul class="info-list">
+        <li class="info-item">
+          <span class="info-label">🚀 شغلی</span>
+          <span class="info-value" style="font-size:.85rem">Full-Stack Developer</span>
+        </li>
+        <li class="info-item">
+          <span class="info-label">🌍 سفر</span>
+          <span class="info-value" style="font-size:.85rem">کار در یک شرکت بین‌المللی</span>
+        </li>
+        <li class="info-item">
+          <span class="info-label">💡 کارآفرینی</span>
+          <span class="info-value" style="font-size:.85rem">راه‌اندازی استارتاپ فناوری</span>
+        </li>
+        <li class="info-item">
+          <span class="info-label">📱 محصول</span>
+          <span class="info-value" style="font-size:.85rem">ساخت اپلیکیشن موبایل</span>
+        </li>
+      </ul>
+
+      <div style="margin-top:20px;padding:16px;background:var(--primary-light);border-radius:var(--radius-sm);border:1px solid #bfdbfe">
+        <p style="font-size:.875rem;color:var(--primary);font-weight:600;margin-bottom:6px">✨ نقل‌قول موردعلاقه‌ام</p>
+        <p style="font-size:.85rem;color:var(--text-muted);font-style:italic;line-height:1.8">
+          «اگر کد بنویسی که حتی خودت هم نمی‌فهمی، شش ماه دیگه هیچ‌کس نمی‌فهمه — از جمله خودت!»
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==========================================
+     صفحه ۷: تماس
+========================================== -->
+<div id="page-contact" class="page">
+  <div class="page-header">
+    <h1>📞 تماس با من</h1>
+    <p>پیام بذار، حتماً جواب می‌دم!</p>
+  </div>
+
+  <div id="contact-alert" class="alert"></div>
+
+  <div class="contact-grid">
+    <div class="card">
+      <div class="card-title">📌 اطلاعات تماس</div>
+      <div class="contact-info-item">
+        <div class="contact-icon">📧</div>
+        <div>
+          <strong>ایمیل</strong>
+          <span>amirhossein@example.com</span>
+        </div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-icon">📱</div>
+        <div>
+          <strong>تلفن</strong>
+          <span>---</span>
+        </div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-icon">🐙</div>
+        <div>
+          <strong>گیت‌هاب</strong>
+          <span>github.com/amirhossein</span>
+        </div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-icon">📍</div>
+        <div>
+          <strong>مکان</strong>
+          <span>ایران</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">✉️ ارسال پیام</div>
+      <form id="contact-form">
+        <div class="form-group">
+          <label>نام شما *</label>
+          <input type="text" name="name" placeholder="مثلاً: علی محمدی" required>
+        </div>
+        <div class="form-group">
+          <label>آدرس ایمیل *</label>
+          <input type="email" name="email" placeholder="example@mail.com" required>
+        </div>
+        <div class="form-group">
+          <label>موضوع</label>
+          <input type="text" name="subject" placeholder="موضوع پیام شما">
+        </div>
+        <div class="form-group">
+          <label>پیام *</label>
+          <textarea name="message" placeholder="پیامت رو اینجا بنویس..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%">📨 ارسال پیام</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- ==========================================
+     صفحه ۸: مدیریت / ورود
+========================================== -->
+<div id="page-login" class="page">
+
+  <!-- Login Form -->
+  <div id="login-form-section">
+    <div class="login-wrapper" style="min-height:auto;padding:0">
+      <div class="login-box" style="margin:0 auto">
+        <div class="login-header">
+          <div class="login-avatar">🔐</div>
+          <h2>ورود به پنل مدیریت</h2>
+          <p>فقط ادمین می‌تواند وارد شود</p>
+        </div>
+        <div id="login-alert" class="alert"></div>
+        <form id="login-form">
+          <div class="form-group">
+            <label>نام کاربری</label>
+            <input type="text" name="username" placeholder="admin" required>
+          </div>
+          <div class="form-group">
+            <label>رمز عبور</label>
+            <input type="password" name="password" placeholder="••••••••" required>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%">🔑 ورود</button>
+        </form>
+        <p style="text-align:center;margin-top:16px;font-size:.8rem;color:var(--text-muted)">
+          پسورد پیش‌فرض: <code style="background:var(--bg);padding:2px 6px;border-radius:4px">admin123</code>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Panel -->
+  <div id="admin-panel" style="display:none">
+    <div class="page-header" style="display:flex;justify-content:space-between;align-items:flex-start">
+      <div>
+        <h1>🛠️ پنل مدیریت</h1>
+        <p>مدیریت پیام‌ها و گالری</p>
+      </div>
+      <button class="btn btn-outline" onclick="logout()">🚪 خروج</button>
+    </div>
+
+    <div class="profile-grid">
+      <div class="card">
+        <div class="card-title">📬 پیام‌های دریافتی</div>
+        <div id="messages-list">در حال بارگذاری...</div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">🖼️ مدیریت گالری</div>
+        <p style="font-size:.875rem;color:var(--text-muted);margin-bottom:16px">برای افزودن تصویر جدید به گالری از دکمه زیر استفاده کنید</p>
+        <button class="btn btn-primary" onclick="navigate('gallery');isAdmin=true;document.getElementById('upload-btn').style.display='inline-flex'">
+          🖼️ رفتن به گالری
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==========================================
+     MODALS
+========================================== -->
+
+<!-- Upload Modal -->
+<div id="upload-modal" class="modal-overlay">
+  <div class="modal">
+    <div class="modal-header">
+      <div class="modal-title">➕ افزودن تصویر جدید</div>
+      <button class="modal-close" onclick="closeModal('upload-modal')">✕</button>
+    </div>
+    <div id="upload-alert" class="alert"></div>
+    <form id="upload-form" enctype="multipart/form-data">
+      <div class="form-group">
+        <label>انتخاب تصویر *</label>
+        <input type="file" name="image" accept="image/*" required style="padding:8px">
+      </div>
+      <div class="form-group">
+        <label>عنوان تصویر</label>
+        <input type="text" name="title" placeholder="عنوان تصویر">
+      </div>
+      <div class="form-group">
+        <label>توضیحات</label>
+        <textarea name="description" placeholder="توضیح کوتاه..." style="min-height:80px"></textarea>
+      </div>
+      <div class="form-group">
+        <label>دسته‌بندی</label>
+        <input type="text" name="category" placeholder="مثلاً: طبیعت، شهری، شخصی">
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%">⬆️ آپلود تصویر</button>
+    </form>
+  </div>
+</div>
+
+<!-- Image View Modal -->
+<div id="image-modal" class="modal-overlay" onclick="closeModal('image-modal')">
+  <div style="max-width:90vw;max-height:90vh">
+    <img id="modal-image" src="" alt="" style="max-width:100%;max-height:85vh;border-radius:var(--radius);box-shadow:0 20px 60px rgba(0,0,0,0.3)">
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+
+<script>
+  // Show upload button when admin is logged in and goes to gallery
+  const origLoadGallery = loadGallery;
+  window.addEventListener('load', () => {
+    checkLoginState().then(() => {
+      if (isAdmin) document.getElementById('upload-btn').style.display = 'inline-flex';
+    });
+  });
+</script>
+
+</body>
+</html>
